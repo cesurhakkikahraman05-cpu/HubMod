@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "hudmod",
+  "version": "1.0.0",
+  "name": "HUD Mod",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "hudmod.HudMod"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "fabricloader": ">=0.18.4"
+  }
+}
